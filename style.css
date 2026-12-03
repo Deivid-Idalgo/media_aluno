@@ -1,0 +1,97 @@
+body {
+  background: #f2f2f2;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 22px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 10px;
+}
+
+input {
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px;
+  background: #2b6cb0;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #234e85;
+}
+
+.resultado {
+  margin-top: 20px;
+  padding: 16px;
+  border: 2px #2b6cb0;
+  border-radius: 6px;
+  text-align: center;
+  min-height: 40px;
+}
+
+.pagina {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.pagina .container {
+  margin: 0;
+  width: 100%;
+}
+
+.dica {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+#listaAlunos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#listaAlunos li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+#listaAlunos li:hover {
+  background: #e8f0fa;
+}
+
+#listaAlunos li.selecionado {
+  background: #2b6cb0;
+  color: #fff;
+}
